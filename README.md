@@ -1,6 +1,6 @@
-# Izix Chatbot
+# Parkmobility Chatbot
 
-A recall of my first attempt at setting up a triage-first customer support chatbot for **Izix** access management (mobile remote, ANPR license plates, visitor links, keypad codes, bookings, spot releases, login/SSO, invites, and Izix credits). It is worth noting that I used a different vendor with a free plan for demonstration purposes.
+A recall of my first attempt at setting up a triage-first customer support chatbot for an access management (mobile remote, ANPR license plates, visitor links, keypad codes, bookings, spot releases, login/SSO, invites, and Izix credits) company. It is worth noting that I used a different vendor with a free plan for demonstration purposes.
 
 ## Core Design Principles
 - **Triage-first ("ask one targeted question first, prescribe second"):** Avoid dumping long troubleshooting lists when a user is under pressure—especially at a gate or barrier.
@@ -12,4 +12,3 @@ A recall of my first attempt at setting up a triage-first customer support chatb
 - `docs/setup-and-build-log.md` — Step-by-step record of how the bot, KB chunks, triage examples, and CRM architecture were developed.
 - `kb/` — Modular Markdown chunks (`WF-01`–`WF-08`) ready for RAG ingestion and Notion storage.
 - `crm/` — CRM schema notes, handoff payloads, and integration/backend files.
-- `.env.example` — Template of environment variables (never commit real secrets).
